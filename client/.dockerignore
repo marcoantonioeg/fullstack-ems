@@ -1,0 +1,30 @@
+# Dependencias locales (Docker instalará las suyas dentro)
+node_modules
+.npm
+.vite
+
+# Compilados locales
+dist
+build
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Git
+.git
+.gitignore
+
+# Variables de entorno (se pasan vía docker-compose)
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# Archivos del sistema y editores
+.DS_Store
+.vscode
+.idea
+Thumbs.dbpe
